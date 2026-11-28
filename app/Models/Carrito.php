@@ -47,7 +47,7 @@ class Carrito extends Model
     }
 
     /**
-     * Items o productos contenidos en el carrito.
+     * Items contenidos en el carrito.
      */
     public function items(): HasMany
     {
